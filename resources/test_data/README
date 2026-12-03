@@ -1,0 +1,39 @@
+# Test Dataset
+
+This package contains dummy data provided solely for testing, validation, quality control (QC), and demonstration purposes. The dataset is intended to allow users to verify the correct installation and operation of the pipeline and associated QC modules, and to illustrate the required structure and format of input files.
+
+Important: These data are synthetic and should not be used for biological, clinical, or epidemiological analysis.
+
+## Dataset Contents
+
+The test dataset contains data for 200 unrelated individuals.
+
+
+**Genotype Data**
+
+Genotype data are provided in standard PLINK binary format:
+
+* `test_data.bed` - genotype matrix
+* `test_data.bim` - variant information
+* `test_data.fam` - sample information
+
+
+**DNA Methylation Data**
+
+The methylation data are provided as an R object stored in `test_data.RData`
+
+
+**Covariate Data**
+
+A tab-delimited text file (`test_data_cov.txt`) containing the minimum required covariates for analysis is provided.
+
+**Configuration File**
+
+A template configuration file (`test_config`) is included containing all required study parameters needed to execute the workflow.
+
+For demonstration purposes:
+
+* Study-specific parameters have been populated with example values.
+* Analyst details have been replaced with dummy values.
+* sftp upload details  have been replaced with dummy values.
+
